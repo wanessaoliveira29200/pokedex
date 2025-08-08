@@ -1,0 +1,105 @@
+/* --- Moldura de Celular --- */
+body {
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.phone {
+    width: 360px;
+    height: 640px;
+    background-color: #f8f8f8;
+    border: 16px solid black;
+    border-radius: 36px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-bar {
+    height: 40px;
+    background-color: #0c0c0c;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.content {
+    flex: 1;
+    background: white;
+    overflow-y: auto;
+}
+
+.bottom-bar {
+    height: 50px;
+    background-color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    font-weight: bold;
+}
+
+/* --- Seu CSS da Pokédex --- */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.lista-pokemon {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 0;
+    margin: 20px;
+    list-style: none;
+}
+
+h3 {
+    margin: 40px;
+}
+
+.pokemon {
+    background-color: #e4d60f;
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+}
+
+.pokemon img {
+    width: 80%;
+}
+
+.pokemon p {
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Tipos */
+.water { background-color: #6890f0; }
+.fire { background-color: #f05030; }
+.grass { background-color: #78c850; }
+.electric { background-color: #f8d030; }
+.psychic { background-color: #f85888; }
+.ice { background-color: #98d8d8; }
+.dragon { background-color: #7038f8; }
+.dark { background-color: #705848; }
+.normal { background-color: #a8a878; }
+.fighting { background-color: #903028; }
+.flying { background-color: #a890f0; }
+.poison { background-color: #a040a0; }
+.ground { background-color: #e0c068; }
+.rock { background-color: #b8a038; }
+.bug { background-color: #a8b820; }
+.ghost { background-color: #705898; }
+.steel { background-color: #b8b8d0; }
+.fairy { background-color: pink; }
